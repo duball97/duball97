@@ -10,7 +10,7 @@
 
 <p><i>full stack dev, founder & legendary freelancer based in portugal</i></p>
 
-<p>4 years of experience coding, background in economics, in crypto since 2020, escaping the office 9-5 by making it in tech. Currently shipping SingFi, a singing game app.</p>
+<p>4 years of experience coding, background in economics, in crypto since 2020, escaping the office 9-5 by making it in tech. Currently building Cadding, an 3d modelling AI app.</p>
 
 </div>
 
